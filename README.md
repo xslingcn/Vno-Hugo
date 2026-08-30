@@ -1,3 +1,5 @@
+
+
 # Vno - Hugo
 ![VnoHugo](https://github.com/xslingcn/vno-hugo/blob/main/images/screenshot.webp?raw=true)
 ![posts](https://github.com/xslingcn/vno-hugo/blob/main/images/posts.webp?raw=true)
@@ -19,7 +21,7 @@ For more information about Hugo, please visit [Hugo's site](https://gohugo.io).
 
 ## Configuration
 
-All configuration could be done in `config.yml`. Everything in the config file should be self-explanatory.
+All configuration could be done in `config.toml`. Everything in the config file should be self-explanatory.
 
 If you want to enable MathJax support, set `math` param in the front matter to `true`.
 
@@ -28,4 +30,3 @@ If you want to enable MathJax support, set `math` param in the front matter to `
 You could replace the background and avatar image in `static/images` folder to change them.
 ## Licence
 Great thanks to [onvcat](https://github.com/onevcat) who made such a great theme. Vno Hugo is followed with Vno Jekyll/Uno and be licensed as [Creative Commons Attribution 4.0 International](http://creativecommons.org/licenses/by/4.0/). See the link for more information.
-
